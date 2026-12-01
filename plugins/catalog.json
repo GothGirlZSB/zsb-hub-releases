@@ -1,7 +1,17 @@
 {
   "format": 1,
-  "updatedAt": "2026-11-25T21:26:25.674Z",
+  "updatedAt": "2026-12-01T18:01:43.898Z",
   "plugins": [
+    {
+      "id": "altmaker",
+      "name": "Alt maker",
+      "version": "1.3.0",
+      "description": "Levels new accounts from Silver I to Global Elite: each chosen account opens weapon cases for XP, claims rank rewards and buys skills on its own, until Global Elite.",
+      "minCore": "1.2.35",
+      "file": "altmaker-1.3.0.json",
+      "sha256": "46a0c8fd232b06440b2348b827dc4f4fd87ce4859f3d14cf7904b76accc3c52f",
+      "size": 75935
+    },
     {
       "id": "armory",
       "name": "Armory",
@@ -55,12 +65,12 @@
     {
       "id": "opener",
       "name": "Opener",
-      "version": "1.17.0",
+      "version": "1.17.1",
       "description": "A tool for opening cases, capsules or collections on the accounts you choose: Practice run shows what it would do, Open now buys a set amount (or what the spare cash covers, or uses what is in stock), opens it all and keeps or sells the drops. Keeps stats of every open: per case and per account, by day, with the best drop.",
       "minCore": "1.2.22",
-      "file": "opener-1.17.0.json",
-      "sha256": "0063c750407475f02edd3be7d3bae981915ace6f2d42302244650c85d6c9c74f",
-      "size": 195766
+      "file": "opener-1.17.1.json",
+      "sha256": "e26c91dfc27ded2cd22efb7b84d1849832cc8d9f5d1ed8c9860e7a72922b9c2f",
+      "size": 197262
     },
     {
       "id": "pass",
