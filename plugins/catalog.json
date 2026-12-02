@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "updatedAt": "2026-12-01T18:01:43.898Z",
+  "updatedAt": "2026-12-02T02:36:51.090Z",
   "plugins": [
     {
       "id": "altmaker",
@@ -55,12 +55,12 @@
     {
       "id": "missions",
       "name": "Missions",
-      "version": "1.5.1",
+      "version": "1.5.2",
       "description": "Claims finished missions on every clicking account and shows mission progress.",
       "minCore": "1.0.6",
-      "file": "missions-1.5.1.json",
-      "sha256": "6700e1b94babb8ab884874f895467cdf87aa5d0ba47777a64a3d9fa586ab6dd1",
-      "size": 16851
+      "file": "missions-1.5.2.json",
+      "sha256": "c824d82a66ba54ae2e3b0ea1ed1917d41cdb49b9e8bb31a1f19b8d97bd473d1c",
+      "size": 17151
     },
     {
       "id": "opener",
@@ -75,12 +75,12 @@
     {
       "id": "pass",
       "name": "Monthly pass",
-      "version": "1.6.0",
+      "version": "1.6.1",
       "description": "Claims ready monthly pass tiers on the accounts you choose — the free track, the Pro track or both.",
       "minCore": "1.0.6",
-      "file": "pass-1.6.0.json",
-      "sha256": "5a1a56bff7920e389d5aa564cea0370e67034d75c103231773783b2ca9bf709e",
-      "size": 10911
+      "file": "pass-1.6.1.json",
+      "sha256": "36002618233441470359542e0b3adf02c929cc5a139ef1bc268c43a37772cb84",
+      "size": 11183
     },
     {
       "id": "proxies",
@@ -95,12 +95,12 @@
     {
       "id": "rewards",
       "name": "Rewards",
-      "version": "1.5.0",
+      "version": "1.5.1",
       "description": "Claims ready /rewards tiers (rank, clicks, vault, inventory value and the rest) on the accounts you choose.",
       "minCore": "1.0.6",
-      "file": "rewards-1.5.0.json",
-      "sha256": "7aa91a2de31aa34c936f14da68c0906e08e5166cf1d82208aa5fded8197c752c",
-      "size": 9854
+      "file": "rewards-1.5.1.json",
+      "sha256": "228cb53ff0755fd11aedb8496ecc44dbbe4720e3e76c549396176f0387fe5347",
+      "size": 10226
     },
     {
       "id": "skillmaps",
