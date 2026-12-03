@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "updatedAt": "2026-12-02T02:36:51.090Z",
+  "updatedAt": "2026-12-03T23:40:50.213Z",
   "plugins": [
     {
       "id": "altmaker",
@@ -125,12 +125,12 @@
     {
       "id": "trader",
       "name": "Trader",
-      "version": "1.13.1",
-      "description": "Moves tokens and items between your accounts: one trade at a time, or by trade routes you set up (from which accounts, to which account, and what goes: tokens, terminals, skins over a price or by name). Both sides must be accounts in this app and clicking. Starts in practice mode.",
+      "version": "1.14.0",
+      "description": "Moves tokens and items between your accounts: one trade at a time, or by trade routes you set up (from which accounts, to which account, and what goes: tokens, terminals, skins over a price or by name). Also turns an account's tokens into money. Both sides must be accounts in this app and clicking. Starts in practice mode.",
       "minCore": "1.2.14",
-      "file": "trader-1.13.1.json",
-      "sha256": "2bef5c0e0b8b75fae4342cb1751b8a4035ba68539a29f578c9156c31e69e3691",
-      "size": 167578
+      "file": "trader-1.14.0.json",
+      "sha256": "e41f2543391ea279e4107116cd322c64821a97f76304392c3d9e7b869b26226b",
+      "size": 176194
     }
   ]
 }
