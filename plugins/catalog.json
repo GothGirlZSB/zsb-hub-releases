@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "updatedAt": "2026-12-03T23:40:50.213Z",
+  "updatedAt": "2026-12-05T15:41:32.502Z",
   "plugins": [
     {
       "id": "altmaker",
@@ -25,12 +25,12 @@
     {
       "id": "converter",
       "name": "Converter",
-      "version": "1.8.1",
-      "description": "Turns what accounts earn into tokens, in steps you choose: sell clicked cases, sell cheap skins, buy capsules with the cash, open them with every drop sold to tokens, upgrade the tokens into Dragon Lores. Starts in practice mode.",
+      "version": "1.9.0",
+      "description": "Sells the cases your accounts click for cash, and if you want, turns the earnings into tokens in steps you choose: sell cheap skins, buy capsules with the cash, open them with every drop sold to tokens, upgrade the tokens into Dragon Lores. \"Just sell cases for cash\" sets it up for money only. Starts in practice mode.",
       "minCore": "1.2.14",
-      "file": "converter-1.8.1.json",
-      "sha256": "9d1e93db957b1a3ac1b202d8dc62561a12f9ef20a93e1bdcabbb8b4588e5de31",
-      "size": 59412
+      "file": "converter-1.9.0.json",
+      "sha256": "cd7dc5bc6a240d89d5fb4e09874a1a80472db14caa4e8b59c833e8b6ec0d19f1",
+      "size": 60856
     },
     {
       "id": "effects",
