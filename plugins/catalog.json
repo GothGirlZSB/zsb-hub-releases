@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "updatedAt": "2026-12-05T15:41:32.502Z",
+  "updatedAt": "2026-12-09T15:55:31.168Z",
   "plugins": [
     {
       "id": "altmaker",
@@ -25,12 +25,12 @@
     {
       "id": "converter",
       "name": "Converter",
-      "version": "1.9.0",
+      "version": "1.9.1",
       "description": "Sells the cases your accounts click for cash, and if you want, turns the earnings into tokens in steps you choose: sell cheap skins, buy capsules with the cash, open them with every drop sold to tokens, upgrade the tokens into Dragon Lores. \"Just sell cases for cash\" sets it up for money only. Starts in practice mode.",
       "minCore": "1.2.14",
-      "file": "converter-1.9.0.json",
-      "sha256": "cd7dc5bc6a240d89d5fb4e09874a1a80472db14caa4e8b59c833e8b6ec0d19f1",
-      "size": 60856
+      "file": "converter-1.9.1.json",
+      "sha256": "72070482cb4564c698f3eaf3712acdff52d4f5f8feecd8da107399da1fe16ab5",
+      "size": 62300
     },
     {
       "id": "effects",
@@ -45,12 +45,12 @@
     {
       "id": "games",
       "name": "Games",
-      "version": "1.12.1",
+      "version": "1.12.2",
       "description": "Plays the games tab for its rewards: the smallest bets that reach each game's next reward tier, only when the reward is worth more than the bets are expected to lose. Tracks bets, wins, rewards and the profit. Starts in practice mode.",
       "minCore": "1.2.14",
-      "file": "games-1.12.1.json",
-      "sha256": "c9d1e66bd38d89905045fa24eccb38ebeb57d66aa3ebd9e6eadca34b49b709ac",
-      "size": 64185
+      "file": "games-1.12.2.json",
+      "sha256": "789a9a58be35e6ee63f8bdba233cbbf6612b64378b43092d502929c8fbbd808d",
+      "size": 64565
     },
     {
       "id": "missions",
@@ -65,12 +65,12 @@
     {
       "id": "opener",
       "name": "Opener",
-      "version": "1.17.1",
+      "version": "1.17.2",
       "description": "A tool for opening cases, capsules or collections on the accounts you choose: Practice run shows what it would do, Open now buys a set amount (or what the spare cash covers, or uses what is in stock), opens it all and keeps or sells the drops. Keeps stats of every open: per case and per account, by day, with the best drop.",
       "minCore": "1.2.22",
-      "file": "opener-1.17.1.json",
-      "sha256": "e26c91dfc27ded2cd22efb7b84d1849832cc8d9f5d1ed8c9860e7a72922b9c2f",
-      "size": 197262
+      "file": "opener-1.17.2.json",
+      "sha256": "8836b49b882d23e5bde5d6da2a8d4dfd91cfa223933681a1beb2926484035ed5",
+      "size": 197866
     },
     {
       "id": "pass",
