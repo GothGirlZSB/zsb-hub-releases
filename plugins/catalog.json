@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "updatedAt": "2026-12-09T23:03:51.114Z",
+  "updatedAt": "2026-12-11T14:13:16.923Z",
   "plugins": [
     {
       "id": "altmaker",
@@ -21,6 +21,16 @@
       "file": "armory-1.21.1.json",
       "sha256": "2181603039a0afc1bc1630de8b9d4528bef127490cff13be619265ec8c6ed7ec",
       "size": 168381
+    },
+    {
+      "id": "cases",
+      "name": "Case manager",
+      "version": "1.0.0",
+      "description": "See the weapon cases your accounts hold and sell the ones you pick, on every account you choose, in one go — for cash at the site's case price (70%). Starts in practice mode.",
+      "minCore": "1.2.14",
+      "file": "cases-1.0.0.json",
+      "sha256": "1b3daf653c033aa197f6a7318d1e21be43bb581cae672cbc70535b294f147415",
+      "size": 20440
     },
     {
       "id": "converter",
