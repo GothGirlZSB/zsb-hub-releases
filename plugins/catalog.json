@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "updatedAt": "2026-12-11T17:29:08.187Z",
+  "updatedAt": "2026-12-11T20:57:37.014Z",
   "plugins": [
     {
       "id": "altmaker",
@@ -75,22 +75,22 @@
     {
       "id": "opener",
       "name": "Opener",
-      "version": "1.19.1",
+      "version": "1.20.0",
       "description": "A tool for opening cases, capsules or collections on the accounts you choose: Practice run shows what it would do, Open now buys a set amount (or what the spare cash covers, or uses what is in stock), opens it all and keeps or sells the drops. Keeps stats of every open: per case and per account, by day, with the best drop.",
       "minCore": "1.2.22",
-      "file": "opener-1.19.1.json",
-      "sha256": "cf9410ed6f1e3183a2c9e492e6339196eab59af51640a54811eb24a8e09aa1b6",
-      "size": 193658
+      "file": "opener-1.20.0.json",
+      "sha256": "fffec81ea9fbd52bf1f98ca0bd446a7b2adc78cf395cbb25d8b1f003ccac3bf8",
+      "size": 209218
     },
     {
       "id": "pass",
-      "name": "Monthly pass",
-      "version": "1.6.1",
-      "description": "Claims ready monthly pass tiers on the accounts you choose — the free track, the Pro track or both.",
+      "name": "Pass",
+      "version": "1.7.0",
+      "description": "Claims ready monthly pass tiers and event pass rewards on the accounts you choose — the free track, the Pro track or both.",
       "minCore": "1.0.6",
-      "file": "pass-1.6.1.json",
-      "sha256": "36002618233441470359542e0b3adf02c929cc5a139ef1bc268c43a37772cb84",
-      "size": 11183
+      "file": "pass-1.7.0.json",
+      "sha256": "b95a27d7fd0d31318c5cea009337e14a78558a05f255062ffd33dec3b2751c5f",
+      "size": 21207
     },
     {
       "id": "proxies",
