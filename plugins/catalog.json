@@ -1,26 +1,26 @@
 {
   "format": 1,
-  "updatedAt": "2026-12-11T14:13:16.923Z",
+  "updatedAt": "2026-12-11T16:47:49.902Z",
   "plugins": [
     {
       "id": "altmaker",
       "name": "Alt maker",
-      "version": "1.3.0",
+      "version": "1.4.0",
       "description": "Levels new accounts from Silver I to Global Elite: each chosen account opens weapon cases for XP, claims rank rewards and buys skills on its own, until Global Elite.",
       "minCore": "1.2.35",
-      "file": "altmaker-1.3.0.json",
-      "sha256": "46a0c8fd232b06440b2348b827dc4f4fd87ce4859f3d14cf7904b76accc3c52f",
-      "size": 75935
+      "file": "altmaker-1.4.0.json",
+      "sha256": "fea8a1c692328445106cbbcd7ebe398c237b20d6a0426af6bd41a4f6d0b0ffec",
+      "size": 79131
     },
     {
       "id": "armory",
       "name": "Armory",
-      "version": "1.21.1",
+      "version": "1.21.2",
       "description": "Star farming for the Armory: one list of accounts and the games they farm XP with (battles, jackpot, upgrade, Guess the Rank, blackjack, crash, dice and plinko (by the Games plugin when it is on, otherwise by the Armory itself)). Keeps every pass going. Credits are spent by hand in the Armory shop tab. Starts off, in practice mode.",
       "minCore": "1.2.14",
-      "file": "armory-1.21.1.json",
-      "sha256": "2181603039a0afc1bc1630de8b9d4528bef127490cff13be619265ec8c6ed7ec",
-      "size": 168381
+      "file": "armory-1.21.2.json",
+      "sha256": "0e0b493211901bd8bdfcaf4dff791dc8715d527fa86d740c0b1422385f94acd2",
+      "size": 168517
     },
     {
       "id": "cases",
@@ -35,12 +35,12 @@
     {
       "id": "converter",
       "name": "Converter",
-      "version": "1.9.1",
+      "version": "1.10.0",
       "description": "Sells the cases your accounts click for cash, and if you want, turns the earnings into tokens in steps you choose: sell cheap skins, buy capsules with the cash, open them with every drop sold to tokens, upgrade the tokens into Dragon Lores. \"Just sell cases for cash\" sets it up for money only. Starts in practice mode.",
       "minCore": "1.2.14",
-      "file": "converter-1.9.1.json",
-      "sha256": "72070482cb4564c698f3eaf3712acdff52d4f5f8feecd8da107399da1fe16ab5",
-      "size": 62300
+      "file": "converter-1.10.0.json",
+      "sha256": "a1f86f7f385ed808017c67664c2f45ef55377d21ce263da0b08e6a057dfb7525",
+      "size": 58185
     },
     {
       "id": "effects",
@@ -75,12 +75,12 @@
     {
       "id": "opener",
       "name": "Opener",
-      "version": "1.17.2",
+      "version": "1.18.0",
       "description": "A tool for opening cases, capsules or collections on the accounts you choose: Practice run shows what it would do, Open now buys a set amount (or what the spare cash covers, or uses what is in stock), opens it all and keeps or sells the drops. Keeps stats of every open: per case and per account, by day, with the best drop.",
       "minCore": "1.2.22",
-      "file": "opener-1.17.2.json",
-      "sha256": "8836b49b882d23e5bde5d6da2a8d4dfd91cfa223933681a1beb2926484035ed5",
-      "size": 197866
+      "file": "opener-1.18.0.json",
+      "sha256": "32816cc16b5716861e9f22e952098f2db421454cc765d537c4d9efd6a4737501",
+      "size": 187114
     },
     {
       "id": "pass",
