@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "updatedAt": "2026-12-11T20:57:37.014Z",
+  "updatedAt": "2026-12-12T00:37:12.759Z",
   "plugins": [
     {
       "id": "altmaker",
@@ -75,12 +75,12 @@
     {
       "id": "opener",
       "name": "Opener",
-      "version": "1.20.0",
+      "version": "1.20.1",
       "description": "A tool for opening cases, capsules or collections on the accounts you choose: Practice run shows what it would do, Open now buys a set amount (or what the spare cash covers, or uses what is in stock), opens it all and keeps or sells the drops. Keeps stats of every open: per case and per account, by day, with the best drop.",
       "minCore": "1.2.22",
-      "file": "opener-1.20.0.json",
-      "sha256": "fffec81ea9fbd52bf1f98ca0bd446a7b2adc78cf395cbb25d8b1f003ccac3bf8",
-      "size": 209218
+      "file": "opener-1.20.1.json",
+      "sha256": "6d989e9ac962c4f635f3b7502eacb1ca9345f3d2579e4e23814081a1d8dfbaaa",
+      "size": 210950
     },
     {
       "id": "pass",
