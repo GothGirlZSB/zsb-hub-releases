@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "updatedAt": "2026-12-12T15:37:25.643Z",
+  "updatedAt": "2026-12-12T17:12:02.710Z",
   "plugins": [
     {
       "id": "altmaker",
@@ -35,12 +35,12 @@
     {
       "id": "converter",
       "name": "Converter",
-      "version": "1.10.0",
+      "version": "1.10.1",
       "description": "Sells the cases your accounts click for cash, and if you want, turns the earnings into tokens in steps you choose: sell cheap skins, buy capsules with the cash, open them with every drop sold to tokens, upgrade the tokens into Dragon Lores. \"Just sell cases for cash\" sets it up for money only. Starts in practice mode.",
       "minCore": "1.2.14",
-      "file": "converter-1.10.0.json",
-      "sha256": "a1f86f7f385ed808017c67664c2f45ef55377d21ce263da0b08e6a057dfb7525",
-      "size": 58185
+      "file": "converter-1.10.1.json",
+      "sha256": "1aa0914d72c371191f570e72d2fcc541d1cdf3032a4c675a02379640c5db8661",
+      "size": 59385
     },
     {
       "id": "effects",
@@ -75,12 +75,12 @@
     {
       "id": "opener",
       "name": "Opener",
-      "version": "1.20.3",
+      "version": "1.20.4",
       "description": "A tool for opening cases, capsules or collections on the accounts you choose: Practice run shows what it would do, Open now buys a set amount (or what the spare cash covers, or uses what is in stock), opens it all and keeps or sells the drops. Keeps stats of every open: per case and per account, by day, with the best drop.",
       "minCore": "1.2.22",
-      "file": "opener-1.20.3.json",
-      "sha256": "d0698628093070664c6d0e92b962b563e11acb48b8ad4de18717c2d61f291714",
-      "size": 212050
+      "file": "opener-1.20.4.json",
+      "sha256": "40cdd3677de04718f41a751348f715b0d0cf70887ec50aaaba81ecc224a1952b",
+      "size": 214466
     },
     {
       "id": "pass",
